@@ -1,0 +1,12 @@
+node_modules/
+dist/
+build/
+*.log
+.env*
+.DS_Store
+
+# Ferramentas de desenvolvimento e material de planejamento
+.specify/
+specs/
+.claude/
+CLAUDE.md
